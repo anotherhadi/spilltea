@@ -91,7 +91,7 @@ func (r *Rules) Request(req *message.Request) (bool, error) {
 			changed = true
 		}
 	}
-	if ua := req.Header.Get("User-Agent"); r.uaSuffix != "" && ua != "" && !strings.HasSuffix(ua, " "+r.uaSuffix) {
+	if ua := req.Header.Get("User-Agent"); r.uaSuffix != "" && ua != "" && !strings.HasSuffix(ua, r.uaSuffix) {
 		req.Header.Set("User-Agent", ua+" "+r.uaSuffix)
 		changed = true
 	}
