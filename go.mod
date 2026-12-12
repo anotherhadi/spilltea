@@ -10,7 +10,7 @@ require (
 	github.com/anotherhadi/httpql v0.0.3
 	github.com/charmbracelet/x/ansi v0.11.9
 	github.com/gorilla/websocket v1.5.3
-	github.com/klauspost/compress v1.18.6
+	github.com/klauspost/compress v1.20.2
 	github.com/lqqyt2423/go-mitmproxy v1.9.4
 	github.com/rs/zerolog v1.33.0
 	github.com/sergi/go-diff v1.4.0
